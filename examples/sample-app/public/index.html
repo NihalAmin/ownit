@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Todo sample</title>
+</head>
+<body>
+  <h1>Todo sample</h1>
+  <p id="message" role="alert"></p>
+
+  <form id="login-form">
+    <label>Username <input name="username" autocomplete="username" required></label>
+    <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+    <button>Log in</button>
+  </form>
+
+  <section id="todo-section" hidden>
+    <form id="todo-form">
+      <label>New todo <input name="text" required></label>
+      <button>Add</button>
+    </form>
+    <ul id="todo-list"></ul>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

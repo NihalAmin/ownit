@@ -1,0 +1,13 @@
+{
+  "name": "ownit-sample-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny todo app with login, used to test OwnIt",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
