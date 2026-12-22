@@ -1,0 +1,9 @@
+{
+  "name": "ownit",
+  "version": "0.1.0",
+  "description": "AI wrote it. Now own it. Understand your own project and practise explaining it in an interview.",
+  "author": {
+    "name": "Nihal Amin"
+  },
+  "license": "MIT"
+}

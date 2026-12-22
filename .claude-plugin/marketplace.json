@@ -1,0 +1,14 @@
+{
+  "name": "nihalamin-plugins",
+  "description": "Claude Code plugins by Nihal Amin",
+  "owner": {
+    "name": "Nihal Amin"
+  },
+  "plugins": [
+    {
+      "name": "ownit",
+      "source": "./plugins/ownit",
+      "description": "Understand the project you built with AI and practise explaining it in an interview."
+    }
+  ]
+}
