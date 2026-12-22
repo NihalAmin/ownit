@@ -15,7 +15,7 @@ OwnIt reads your real code and explains it in simple English, with file paths an
 You need [Claude Code](https://code.claude.com/docs/en/quickstart). Run these inside Claude Code:
 
 ```
-/plugin marketplace add <my-github-username>/ownit
+/plugin marketplace add NihalAmin/ownit
 /plugin install ownit@nihalamin-plugins
 ```
 
