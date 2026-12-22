@@ -1,6 +1,10 @@
-# OwnIt
+<p align="center">
+  <img src="assets/logo.svg" alt="OwnIt logo: a green name badge with a code prompt on it" width="128">
+</p>
 
-**AI wrote it. Now own it.**
+<h1 align="center">OwnIt</h1>
+
+<p align="center"><strong>AI wrote it. Now own it.</strong></p>
 
 OwnIt is a Claude Code plugin that helps you understand your own project and practise explaining it.
 
